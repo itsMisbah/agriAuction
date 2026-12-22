@@ -2,15 +2,14 @@
 
 ## 📖 Problem Statement
 
-In Pakistan, farmers receive only **30–40%** of the final market price for their crops because of multiple middlemen (Aarhti system). AgriAuction removes this layer entirely — farmers list their crops with a base price, buyers bid competitively, and the highest bidder wins directly.
-
+In Pakistan, farmers often receive a smaller share of the final selling price due to multiple middlemen. AgriAuction aims to eliminate these intermediaries by allowing farmers to list their crops at a base price while buyers place competitive bids. The highest bidder wins the auction directly.
 ---
 
 ## ✨ Key Features
 
 - **Role-based registration** — users select Farmer or Buyer role before signing up
-- **Role Base Access Management** Only farmer can list Crops and edit and only buyer can bit crops and check marketplace
-- **Google OAuth2 & JWT** social login via `django-allauth` and implement JWT Authentication
+- **Role Based Access Management** Only farmer can list crops and edit and only buyer can bid crops and check marketplace
+- **Google OAuth2 & JWT** social login using `django-allauth` and implement JWT Authentication
 - **Automation expiry logic for crop** — apply automation for winner announce and expire the crop
 - **Validation in bidding** — validat bid to ensure it must be greater then current highest bid
 
@@ -63,7 +62,7 @@ python manage.py createsuperuser
 python manage.py runserver
 ```
 
-**Live Demo**: [https://https://agrifarma.up.railway.app](https://https://agrifarma.up.railway.app)
+**Live Demo**: [https://agrifarma.up.railway.app](https://agrifarma.up.railway.app)
 
 ## 👩‍💻 Author
 
